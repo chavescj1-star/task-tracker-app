@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel intro">
+      <p class="eyebrow">JavaScript Productivity App</p>
+      <h1>Task Tracker</h1>
+      <p>Add, complete, filter, and save tasks with a clean user interface.</p>
+    </section>
+
+    <section class="panel">
+      <form id="task-form" class="task-form">
+        <input id="task-input" type="text" placeholder="Add a new task..." />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <div class="toolbar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+        <button id="clear-completed" class="ghost">Clear Completed</button>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty">No tasks yet. Add your first one above.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
